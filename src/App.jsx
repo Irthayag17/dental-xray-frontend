@@ -151,13 +151,12 @@ export default function App() {
         }}>Sign In</button>
       </nav>
 
-      {/* HERO — BIG CARTOON TITLE CENTERED */}
+      {/* HERO */}
       <div style={{
         position: "relative", zIndex: 10,
         textAlign: "center",
         padding: "50px 20px 32px",
       }}>
-        {/* Pill badge */}
         <div style={{
           display: "inline-flex", alignItems: "center", gap: 6,
           background: "rgba(255,255,255,0.82)", borderRadius: 30,
@@ -172,7 +171,6 @@ export default function App() {
           </span>
         </div>
 
-        {/* GIANT CARTOON "Dentalyze" */}
         <div style={{ marginBottom: 20, lineHeight: 1 }}>
           <span style={{
             display: "inline-block",
@@ -185,7 +183,6 @@ export default function App() {
             backgroundClip: "text",
             WebkitTextFillColor: "transparent",
             filter: "drop-shadow(0px 5px 0px rgba(3,105,161,0.18)) drop-shadow(3px 3px 0px rgba(186,230,253,0.8))",
-            textShadow: "none",
           }}>
             Dental
           </span>
@@ -205,7 +202,6 @@ export default function App() {
           </span>
         </div>
 
-        {/* Subtitle pill */}
         <div style={{
           display: "inline-block",
           fontSize: 16, fontWeight: 700,
@@ -416,7 +412,7 @@ export default function App() {
           }}>
             {result?.image ? (
               <img
-                src={`data:image/jpeg;base64,${result.image}`}
+                src={result.image}
                 alt="Detection result"
                 style={{ width: "100%", height: "100%", objectFit: "contain", borderRadius: 14 }}
               />
